@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Set character encoding and viewport for responsive design -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Page Title -->
+    <title>Drawing App</title>
+    
+    <!-- Link CSS files -->
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./asset/fontawesome/css/all-fonts.min.css" />
+  </head>
+  <body>
+    <!-- Main App Container -->
+    <div class="app">
+
+      <!-- Sidebar: Shape and Tool Buttons -->
+      <div class="shapes-container">
+        <!-- Section Title: Shapes -->
+        <h2 class="titles">Shapes</h2>
+        
+        <!-- Shape Buttons -->
+        <button class="rectangle-btn"><i class="far fa-square"></i><span>Rectangle</span></button>
+        <button class="circle-btn"><i class="far fa-circle"></i><span>Circle</span></button>
+        <button class="triangle-btn"><i class="fas fa-play"></i><span>Triangle</span></button>
+        <button class="line-btn"><i class="fas fa-slash"></i><span>Line</span></button>
+
+        <!-- Section Title: Options -->
+        <h2 class="titles">Options</h2>
+        
+        <!-- Tool Buttons -->
+        <button class="brush-btn active"><i class="fas fa-paint-brush"></i><span>Brush</span></button>
+        <button class="eraser-btn"><i class="fas fa-eraser"></i><span>Eraser</span></button>
+      </div>
+
+      <!-- Canvas Area -->
+      <div class="canvas-container">
+        <!-- Canvas Wrapper -->
+        <div class="canvas-wrapper">
+          <!-- Drawing Canvas -->
+          <canvas id="drawing-canvas" width="800" height="500"></canvas>
+        </div>
+
+        <!-- Controls Below Canvas -->
+        <div class="controls">
+
+          <!-- Color Picker Section -->
+          <div class="colors">
+            <!-- Predefined Colors -->
+            <div class="color-option active black-color-div" style="background-color: #000000" data-color="#000000"></div>
+            <div class="color-option" style="background-color: #667eea" data-color="#667eea"></div>
+            <div class="color-option" style="background-color: #764ba2" data-color="#764ba2"></div>
+            <div class="color-option" style="background-color: #ff6b6b" data-color="#ff6b6b"></div>
+            <div class="color-option" style="background-color: #4ecdc4" data-color="#4ecdc4"></div>
+            <div class="color-option" style="background-color: #ffe66d" data-color="#ffe66d"></div>
+            <!-- Custom Color Picker -->
+            <div class="color-option color-option-input">
+              <input type="color" name="color" id="color-input" />
+            </div>
+          </div>
+
+          <!-- Brush Size Slider -->
+          <div class="slider-container">
+            <input type="range" min="1" max="20" value="5" class="slider" id="brush-size" />
+          </div>
+
+          <!-- Additional Tools -->
+          <div class="tools">
+            <button class="clear-btn"><i class="fas fa-trash"></i>Clear</button>
+            <button class="save-btn"><i class="fas fa-download"></i>Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Link JavaScript file -->
+    <script src="./script.js"></script>
+  </body>
+</html>
