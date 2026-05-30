@@ -8,6 +8,14 @@ It provides a smooth canvas experience with multiple tools, colors, brush sizes,
 
 ---
 
+## 🌐 Live Demo
+
+**Try it now:** 👉 [https://mohammad-2012.github.io/Drawing-or-Paint-App-in-HTML-CSS-JavaScript/](https://mohammad-2012.github.io/Drawing-or-Paint-App-in-HTML-CSS-JavaScript/) 👈
+
+Click the link above to start drawing directly in your browser!
+
+---
+
 ## ✨ Features
 
 - ✏️ **Freehand Drawing** – Click & drag to paint on canvas.
